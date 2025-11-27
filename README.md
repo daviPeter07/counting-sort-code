@@ -63,3 +63,18 @@ Exibe no console o array após a ordenação.
 ### Linhas 39-41: Exemplo comentado com números negativos
 O código comentado mostra um exemplo de array que causaria erro. O Counting Sort não funciona com números negativos porque tentaria acessar índices negativos no `countArray`, o que não é possível em JavaScript.
 
+### Etapas resumidas :
+
+1. Encontrar maxValue
+   ↓
+2. Criar countArray preenchido com zeros
+   ↓
+3. Contar quantas vezes cada valor aparece
+   ↓
+4. Transformar contagens em posições acumuladas
+   ↓
+5. Criar outputArray vazio
+   ↓
+6. Construir array ordenado (de trás para frente)
+   ↓
+7. Retornar array ordenado
